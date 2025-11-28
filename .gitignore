@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+
+# Tensorflow large build files
+*.dll
+*.h5
+
+# System / IDE files
+.DS_Store
+.vscode/
+.idea/
